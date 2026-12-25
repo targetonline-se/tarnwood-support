@@ -70,7 +70,7 @@ footer p{margin:0}
 <li>Preview the store on a phone and place a test order.</li>
 <li>Select <strong>Publish</strong> when everything looks right.</li>
 </ol>
-<p>The pages below come ready to use. Assign a template to a page under <strong>Theme template</strong> on that page in your admin.</p>
+<p>The templates below come ready to use. Choose one under <strong>Theme template</strong> on a page or product in your admin. Replace the sample advice in the lure template with facts about your own products.</p>
 <div class="scroll" tabindex="0" role="region" aria-label="Table: Get started"><table>
 <thead>
 <tr>
@@ -94,6 +94,10 @@ footer p{margin:0}
 <tr>
 <td>faq</td>
 <td>Questions and answers in rows that open</td>
+</tr>
+<tr>
+<td>lure</td>
+<td>Product pages for diving lures, with fishing tips, a water view, and a comparison</td>
 </tr>
 </tbody>
 </table></div>
@@ -208,11 +212,12 @@ footer p{margin:0}
 <tr>
 <td>Quick order</td>
 <td>Lists every variant in one table so customers can order several at once</td>
-<td>A product with one or two options</td>
+<td>A product with one or two options, at most 50 values each and 250 variants</td>
 </tr>
 </tbody>
 </table></div>
-<p>The colors in the water view are a simulation. Real water varies, so keep the note under the image.</p>
+<p>The colors in the water view are a simulation. Real water varies, so keep the note under the image. Choose feet or meters under <strong>Unit</strong>. The slider shows that unit, and the colors follow it: 1 m counts as 3.28 ft.</p>
+<p>Quick order shows your specifications beside the table when <strong>Facts</strong> is empty. Order limits you set for a variant in Shopify apply in the table.</p>
 <h3 id="sales-and-content-sections">Sales and content sections</h3>
 <div class="scroll" tabindex="0" role="region" aria-label="Table: Sales and content sections"><table>
 <thead>
@@ -321,11 +326,12 @@ Hooks: 2 x size 6 treble
 <p>You can use other metafields. Enter their namespace and key in <strong>Theme settings &gt; Product cards</strong> and in the <strong>Specifications</strong> block.</p>
 <h3 id="options-with-images-or-colors">Options with images or colors</h3>
 <p>Enter an option name, such as Color, in the <strong>Variant picker</strong> block to show each value with its variant image. Other options show color swatches when you have set them up in Shopify, or text.</p>
+<p>To set up a swatch, open the product, select the option under <strong>Variants</strong>, connect it to the Color category metafield, and choose a color or image for each value. To show text instead of swatches everywhere, turn off <strong>Show color swatches</strong> in <strong>Theme settings &gt; Product cards</strong>.</p>
 <h3 id="stock-pre-orders-and-sold-out-products">Stock, pre-orders, and sold out products</h3>
 <ul>
 <li><strong>Inventory status</strong> reads the real stock of each variant. Choose the number where it changes to a low stock message.</li>
 <li><strong>Show pre-order label</strong> changes the button text when a variant has no stock and you let customers keep buying it.</li>
-<li><strong>Back in stock request</strong> appears when a variant is sold out. Each request arrives in your store email, and you reply yourself when the product is back.</li>
+<li><strong>Back in stock request</strong> is a block you can add. It appears when a variant is sold out. Each request arrives in your store email. Nothing is sent automatically, so you reply yourself when the product is back.</li>
 </ul>
 <h3 id="buy-buttons">Buy buttons</h3>
 <p>Turn on the bar with add to cart when scrolling to keep the button within reach. On phones the button shows no price, because the price is right above it. Gift cards can show a form for the recipient.</p>
@@ -419,7 +425,7 @@ Walleye
 </tr>
 <tr>
 <td>The free shipping message is wrong</td>
-<td>The goal matches your shipping rates and uses your store currency</td>
+<td>The goal matches your shipping rates and uses your store currency. The message is hidden for customers who pay in another currency</td>
 </tr>
 <tr>
 <td>Black edges or a dark box around a product in the water view</td>
@@ -427,12 +433,17 @@ Walleye
 </tr>
 <tr>
 <td>The quick order table does not show</td>
-<td>The product has one or two options, not three</td>
+<td>The product has one or two options, at most 50 values each, and is not a gift card</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="updates">Updates</h2>
-<p>Shopify adds a new version to your theme library when you update, and your settings carry over. Changes you made in the code do not, so keep a copy of them. Check the new version before you publish it.</p>
+<p>There are two kinds of updates:</p>
+<ul>
+<li><strong>Automatic:</strong> when the code of your theme is unchanged, Shopify may replace it with the new version directly.</li>
+<li><strong>Manual:</strong> otherwise, select the version notification under <strong>Online Store &gt; Themes</strong> to add the new version to your theme library as a separate copy.</li>
+</ul>
+<p>Your settings normally carry over. If a new version no longer supports a setting, that setting may return to its default. Code changes do not carry over, so keep a copy of them. Check the new version before you publish it.</p>
 <h2 id="support">Support</h2>
 <p>Find quick answers and the contact form on the <a href="https://targetonline-se.github.io/tarnwood-support/">Tarnwood support page</a>. We reply by email within two business days.</p>
 <p>Support covers setup questions, theme settings, and errors in the theme. It does not cover custom code, third-party apps, or store content such as products and texts. Include your store address and a screenshot so we can help faster.</p>
